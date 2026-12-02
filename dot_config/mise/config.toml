@@ -1,4 +1,8 @@
+[plugins]
+krew = "https://github.com/soupglasses/mise-krew"
+
 [tools]
+"flux2" = "latest"
 "fnox" = "latest"
 "go" = "latest"
 "python" = "latest"
@@ -6,8 +10,17 @@
 "node" = "latest"
 "bitwarden" = "latest"
 "gcloud" = "latest"
-"uv" = "latest"
+uv = "latest"
+vault = "latest"
+talosctl = "latest"
+starship = "latest"
+kubectl = "latest"
+pulumi = "latest"
+gitui = "latest"
 "github:gotestyourself/gotestsum" = "latest"
 "github:infisical/cli" = "latest"
+"github:nextest-rs/nextest" = "latest"
 "npm:@mermaid-js/mermaid-cli" = "latest"
 "pipx:mkdocs" = { version = "latest", uvx_args = "--with mkdocs-techdocs-core" }
+"krew:tree" = "latest"
+"krew:cnpg" = "latest"

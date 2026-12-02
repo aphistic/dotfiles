@@ -8,6 +8,7 @@ abbr gl="git lg"
 abbr gp="git push"
 abbr gpl="git pull"
 abbr gs="git status"
+abbr gtui="gitui"
 
 abbr jjs="jj status"
 abbr jjl="jj log --reversed"
